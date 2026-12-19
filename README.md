@@ -5,7 +5,7 @@
 - 🌱 Currently learning: **Git, Python, modern web development, and cybersecurity fundamentals**
 - 🛠️ Building: **web projects for local businesses and AI-powered automations**
 - 📍 Barcelona, Spain
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/tu-perfil-aqui/)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/alejandro-alvarez-143167377/)
 
 ---
 
