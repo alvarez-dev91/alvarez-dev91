@@ -5,6 +5,7 @@
 - 🌱 Currently learning: **Git, Python, modern web development, and cybersecurity fundamentals**
 - 🛠️ Building: **web projects for local businesses and AI-powered automations**
 - 📍 Barcelona, Spain
+- 📫 Reach me on LinkedIn
 
 ---
 
