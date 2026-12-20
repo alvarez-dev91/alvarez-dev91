@@ -5,9 +5,10 @@
 - 🌱 Currently learning: **Git, Python, modern web development, and cybersecurity fundamentals**
 - 🛠️ Building: **web projects for local businesses and AI-powered automations**
 - 📍 Barcelona, Spain
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/alejandro-alvarez-143167377/)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/alvarez-dev91/)
 
 ---
 
 ### Tech Stack & Tools
+
 `HTML` · `CSS` · `JavaScript` · `Python` · `Git` · `Linux` · `Networking (TCP/IP)`
